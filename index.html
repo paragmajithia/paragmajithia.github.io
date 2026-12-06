@@ -162,83 +162,6 @@
       background-color: var(--bg-tertiary);
     }
 
-    /* Social Share Buttons */
-    .social-share {
-      display: flex;
-      gap: 10px;
-      margin-top: 16px;
-      flex-wrap: wrap;
-      justify-content: flex-start;
-    }
-
-    .share-btn {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      padding: 8px 12px;
-      border-radius: 6px;
-      text-decoration: none;
-      font-size: 13px;
-      font-weight: 600;
-      transition: all 0.3s ease;
-      border: 2px solid;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-      backdrop-filter: blur(10px);
-      flex: 1;
-      min-width: 100px;
-      max-width: 150px;
-      justify-content: center;
-    }
-
-    .share-btn:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 6px 20px var(--shadow-color);
-    }
-
-    .share-btn.linkedin {
-      color: #0077b5;
-      border-color: #0077b5;
-      background-color: rgba(0, 119, 181, 0.1);
-    }
-    .share-btn.linkedin:hover {
-      background-color: #0077b5;
-      color: white;
-      border-color: #0077b5;
-    }
-
-    .share-btn.twitter {
-      color: #1da1f2;
-      border-color: #1da1f2;
-      background-color: rgba(29, 161, 242, 0.1);
-    }
-    .share-btn.twitter:hover {
-      background-color: #1da1f2;
-      color: white;
-      border-color: #1da1f2;
-    }
-
-    .share-btn.facebook {
-      color: #1877f2;
-      border-color: #1877f2;
-      background-color: rgba(24, 119, 242, 0.1);
-    }
-    .share-btn.facebook:hover {
-      background-color: #1877f2;
-      color: white;
-      border-color: #1877f2;
-    }
-
-    .share-btn.whatsapp {
-      color: #25d366;
-      border-color: #25d366;
-      background-color: rgba(37, 211, 102, 0.1);
-    }
-    .share-btn.whatsapp:hover {
-      background-color: #25d366;
-      color: white;
-      border-color: #25d366;
-    }
-
     /* Timeline Styles for Experience */
     .timeline {
       position: relative;
@@ -327,13 +250,26 @@
         <a href="#philanthropy" class="hover:text-indigo-600 transition">Philanthropy</a>
         <a href="https://paragmajithia.com/blog/" target="_blank" rel="noopener" class="hover:text-indigo-600 transition">Blog</a>
       </nav>
+      <button id="menu-toggle" class="theme-toggle md:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <i data-lucide="menu" class="w-6 h-6" aria-hidden="true"></i>
+      </button>
       <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode">
         <i data-lucide="sun" class="w-5 h-5" aria-hidden="true"></i>
       </button>
       <a href="https://www.linkedin.com/in/parag-majithia/" target="_blank" class="flex items-center space-x-2 px-4 py-2 bg-indigo-600 text-white rounded-lg shadow hover:bg-indigo-700 transition" aria-label="Connect with Parag Majithia on LinkedIn">
         <i data-lucide="linkedin" class="w-5 h-5" aria-hidden="true"></i>
-        <span>LinkedIn</span>
+        <span class="hidden sm:inline">LinkedIn</span>
       </a>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 border-t" style="border-color: var(--border-color);">
+      <a href="#home" class="mobile-link block py-3 font-medium hover:text-indigo-600 transition">Home</a>
+      <a href="#skills" class="mobile-link block py-3 font-medium hover:text-indigo-600 transition">Skills</a>
+      <a href="#experience" class="mobile-link block py-3 font-medium hover:text-indigo-600 transition">Experience</a>
+      <a href="#education" class="mobile-link block py-3 font-medium hover:text-indigo-600 transition">Education</a>
+      <a href="#leisure" class="mobile-link block py-3 font-medium hover:text-indigo-600 transition">Projects</a>
+      <a href="#certificates" class="mobile-link block py-3 font-medium hover:text-indigo-600 transition">Certificates</a>
+      <a href="#philanthropy" class="mobile-link block py-3 font-medium hover:text-indigo-600 transition">Philanthropy</a>
+      <a href="https://paragmajithia.com/blog/" target="_blank" rel="noopener" class="mobile-link block py-3 font-medium hover:text-indigo-600 transition">Blog</a>
     </div>
   </header>
 
@@ -359,25 +295,7 @@
           <span class="px-3 py-1 rounded-full bg-white/15 text-sm font-medium">Distributed Systems</span>
           <span class="px-3 py-1 rounded-full bg-white/15 text-sm font-medium">Agentic AI</span>
         </div>
-        <div class="flex flex-wrap gap-3 pt-4">
-          <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fparagmajithia.github.io" target="_blank" class="share-btn linkedin" aria-label="Share on LinkedIn">
-            <i data-lucide="linkedin" class="w-4 h-4"></i>
-            <span>Share</span>
-          </a>
-          <a href="https://twitter.com/intent/tweet?text=Check%20out%20Parag%20Majithia%27s%20portfolio%20-%20Engineering%20Leader%20and%20Solution%20Architect%20with%2022%20years%20experience&url=https%3A%2F%2Fparagmajithia.github.io" target="_blank" class="share-btn twitter" aria-label="Share on Twitter">
-            <i data-lucide="twitter" class="w-4 h-4"></i>
-            <span>Tweet</span>
-          </a>
-          <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fparagmajithia.github.io" target="_blank" class="share-btn facebook" aria-label="Share on Facebook">
-            <i data-lucide="facebook" class="w-4 h-4"></i>
-            <span>Share</span>
-          </a>
-          <a href="https://wa.me/?text=Check%20out%20Parag%20Majithia%27s%20portfolio%20-%20Engineering%20Leader%20and%20Solution%20Architect%20with%2022%20years%20experience%20https%3A%2F%2Fparagmajithia.github.io" target="_blank" class="share-btn whatsapp" aria-label="Share on WhatsApp">
-            <i data-lucide="message-circle" class="w-4 h-4"></i>
-            <span>WhatsApp</span>
-          </a>
         </div>
-      </div>
       <div class="flex-1 flex justify-center fade-in">
         <img src="images/Parag2.jpeg" alt="Parag Majithia - Engineering Leader and Solution Architect" class="rounded-3xl shadow-2xl max-w-sm md:max-w-md hover:scale-105 transition-transform duration-300">
       </div>
@@ -901,6 +819,19 @@
       // lucide.createIcons() swaps <i> for <svg>, so rebuild the icon element each time
       themeToggle.innerHTML = '<i data-lucide="' + (theme === 'light' ? 'moon' : 'sun') + '" class="w-5 h-5" aria-hidden="true"></i>';
     }
+
+    // Mobile menu
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    function setMenu(open) {
+      mobileMenu.classList.toggle('hidden', !open);
+      menuToggle.setAttribute('aria-expanded', open);
+      menuToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      menuToggle.innerHTML = '<i data-lucide="' + (open ? 'x' : 'menu') + '" class="w-6 h-6" aria-hidden="true"></i>';
+      lucide.createIcons();
+    }
+    menuToggle.addEventListener('click', () => setMenu(mobileMenu.classList.contains('hidden')));
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
 
     // Initialize Lucide icons
     lucide.createIcons();
