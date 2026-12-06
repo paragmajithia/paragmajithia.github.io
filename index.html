@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Parag Majithia - Senior Software Engineer & Technical Lead | 20+ Years Experience</title>
-  <meta name="description" content="Parag Majithia - Seasoned Software Technical Lead with 20+ years of experience in full-stack development, cloud solutions, and team leadership. Expert in Java, .NET, React, AWS, GCP.">
-  <meta name="keywords" content="Parag Majithia, Software Engineer, Technical Lead, Java Developer, .NET Developer, Cloud Architect, AWS, GCP, React, Node.js, Mumbai">
+  <title>Parag Majithia - Engineering Leader &amp; Solution Architect | .NET, Cloud, Agentic AI</title>
+  <meta name="description" content="Parag Majithia - Engineering leader and hands-on solution architect with 22 years of experience building platforms in financial services, commodities trading and media streaming. C#/.NET, GCP, distributed systems and agentic AI.">
+  <meta name="keywords" content="Parag Majithia, Solution Architect, Engineering Leader, .NET, C#, GCP, Agentic AI, Google ADK, MCP, Vertex AI, Kubernetes, Java, Mumbai">
   <meta name="author" content="Parag Majithia">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://paragmajithia.github.io/">
@@ -13,15 +13,15 @@
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://paragmajithia.github.io/">
-  <meta property="og:title" content="Parag Majithia - Senior Software Engineer & Technical Lead">
-  <meta property="og:description" content="20+ years of software development experience. Expert in full-stack development, cloud solutions, and technical leadership.">
+  <meta property="og:title" content="Parag Majithia - Engineering Leader &amp; Solution Architect">
+  <meta property="og:description" content="22 years building platforms. Hands-on solution architect: .NET, GCP, distributed systems and production agentic AI.">
   <meta property="og:image" content="https://paragmajithia.github.io/images/Parag2.jpeg">
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image">
   <meta property="twitter:url" content="https://paragmajithia.github.io/">
-  <meta property="twitter:title" content="Parag Majithia - Senior Software Engineer & Technical Lead">
-  <meta property="twitter:description" content="20+ years of software development experience. Expert in full-stack development, cloud solutions, and technical leadership.">
+  <meta property="twitter:title" content="Parag Majithia - Engineering Leader &amp; Solution Architect">
+  <meta property="twitter:description" content="22 years building platforms. Hands-on solution architect: .NET, GCP, distributed systems and production agentic AI.">
   <meta property="twitter:image" content="https://paragmajithia.github.io/images/Parag2.jpeg">
 
   <!-- Favicon -->
@@ -42,7 +42,7 @@
   </script>
 
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -50,13 +50,20 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Parag Majithia",
-    "jobTitle": "Senior Software Engineer & Technical Lead",
-    "description": "Seasoned Software Technical Lead with 20+ years of hands-on software development and team leadership experience",
+    "jobTitle": "Engineering Leader & Solution Architect",
+    "description": "Engineering leader and hands-on solution architect with 22 years of experience in financial services, commodities trading and media streaming",
+    "worksFor": { "@type": "Organization", "name": "MSCI Inc." },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "IIIT Bangalore" },
+      { "@type": "CollegeOrUniversity", "name": "Symbiosis, Pune" },
+      { "@type": "CollegeOrUniversity", "name": "PVPP College of Engineering, Mumbai" }
+    ],
     "image": "https://paragmajithia.github.io/images/Parag2.jpeg",
     "url": "https://paragmajithia.github.io/",
     "sameAs": [
       "https://www.linkedin.com/in/parag-majithia/",
-      "https://github.com/paragmajithia"
+      "https://github.com/paragmajithia",
+      "https://paragmajithia.com/blog/"
     ],
     "address": {
       "@type": "PostalAddress",
@@ -65,21 +72,21 @@
       "addressCountry": "India"
     },
     "knowsAbout": [
-      "Software Development",
-      "Java",
+      "Solution Architecture",
       "C# .NET",
-      "JavaScript",
-      "Node.js",
-      "React",
-      "AWS",
+      "Agentic AI",
+      "Google ADK",
+      "Model Context Protocol",
+      "Multi-tenant SaaS",
+      "Distributed Systems",
       "GCP",
-      "Docker",
       "Kubernetes",
+      "Java",
       "Cloud Architecture"
     ],
     "hasOccupation": {
       "@type": "Occupation",
-      "name": "Software Engineer",
+      "name": "Solution Architect",
       "occupationLocation": {
         "@type": "City",
         "name": "Mumbai"
@@ -127,6 +134,12 @@
       --navbar-bg: rgba(15, 23, 42, 0.85);
       --footer-bg: linear-gradient(135deg, #1e293b, #312e81);
     }
+
+    /* Theme-aware text helpers (fixes unreadable text in dark mode) */
+    .section-title { color: var(--text-primary); }
+    .muted { color: var(--text-secondary); }
+    .body-text { color: var(--text-primary); opacity: 0.9; }
+    .hero-bg h3, .hero-bg h1, .hero-bg p { text-shadow: none; }
 
     .gradient-bg { background: var(--gradient-bg); }
     .hero-bg { background: var(--gradient-bg); }
@@ -308,9 +321,11 @@
         <a href="#home" class="hover:text-indigo-600 transition">Home</a>
         <a href="#skills" class="hover:text-indigo-600 transition">Skills</a>
         <a href="#experience" class="hover:text-indigo-600 transition">Experience</a>
+        <a href="#education" class="hover:text-indigo-600 transition">Education</a>
         <a href="#leisure" class="hover:text-indigo-600 transition">Projects</a>
         <a href="#certificates" class="hover:text-indigo-600 transition">Certificates</a>
         <a href="#philanthropy" class="hover:text-indigo-600 transition">Philanthropy</a>
+        <a href="https://paragmajithia.com/blog/" target="_blank" rel="noopener" class="hover:text-indigo-600 transition">Blog</a>
       </nav>
       <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode">
         <i data-lucide="sun" class="w-5 h-5" aria-hidden="true"></i>
@@ -329,21 +344,27 @@
         <h3 class="text-xl md:text-2xl">Hi 👋, I'm</h3>
         <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">
           <span class="text-white">Parag Majithia</span><br>
-          <span class="text-amber-400">Software Engineer</span>
+          <span class="text-amber-400">Engineering Leader &amp; Solution Architect</span>
         </h1>
         <p class="text-lg md:text-xl text-gray-100 max-w-2xl">
-          Seasoned Technical Lead with 20+ years in software development and team leadership. Driving project success through agile methodologies, cloud integration, and innovative solutions.
+          Engineering leader and hands-on solution architect with 22 years of experience building platforms in financial services, commodities trading and media streaming. Currently designing and building on C#/.NET and GCP, including production agentic AI.
         </p>
         <div class="flex flex-col sm:flex-row gap-4 pt-6">
-          <a href="pdfs/resume-masked.pdf" download class="px-6 py-3 bg-white text-indigo-600 rounded-lg shadow-lg hover:bg-indigo-50 transition font-semibold border-2 border-white hover:border-indigo-300 text-center">Download Resume</a>
+          <a href="pdfs/resume-masked.pdf" download="Parag-Majithia-Resume-2026.pdf" class="px-6 py-3 bg-white text-indigo-600 rounded-lg shadow-lg hover:bg-indigo-50 transition font-semibold border-2 border-white hover:border-indigo-300 text-center">Download Resume</a>
           <a href="https://www.linkedin.com/in/parag-majithia/" target="_blank" class="px-6 py-3 bg-white/20 backdrop-blur-sm border-2 border-white text-white rounded-lg hover:bg-white hover:text-indigo-600 transition font-semibold text-center">View LinkedIn</a>
+        </div>
+        <div class="flex flex-wrap gap-2 pt-2">
+          <span class="px-3 py-1 rounded-full bg-white/15 text-sm font-medium">.NET</span>
+          <span class="px-3 py-1 rounded-full bg-white/15 text-sm font-medium">GCP</span>
+          <span class="px-3 py-1 rounded-full bg-white/15 text-sm font-medium">Distributed Systems</span>
+          <span class="px-3 py-1 rounded-full bg-white/15 text-sm font-medium">Agentic AI</span>
         </div>
         <div class="flex flex-wrap gap-3 pt-4">
           <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fparagmajithia.github.io" target="_blank" class="share-btn linkedin" aria-label="Share on LinkedIn">
             <i data-lucide="linkedin" class="w-4 h-4"></i>
             <span>Share</span>
           </a>
-          <a href="https://twitter.com/intent/tweet?text=Check%20out%20Parag%20Majithia%27s%20portfolio%20-%20Senior%20Software%20Engineer%20with%2020%2B%20years%20experience&url=https%3A%2F%2Fparagmajithia.github.io" target="_blank" class="share-btn twitter" aria-label="Share on Twitter">
+          <a href="https://twitter.com/intent/tweet?text=Check%20out%20Parag%20Majithia%27s%20portfolio%20-%20Engineering%20Leader%20and%20Solution%20Architect%20with%2022%20years%20experience&url=https%3A%2F%2Fparagmajithia.github.io" target="_blank" class="share-btn twitter" aria-label="Share on Twitter">
             <i data-lucide="twitter" class="w-4 h-4"></i>
             <span>Tweet</span>
           </a>
@@ -351,14 +372,14 @@
             <i data-lucide="facebook" class="w-4 h-4"></i>
             <span>Share</span>
           </a>
-          <a href="https://wa.me/?text=Check%20out%20Parag%20Majithia%27s%20portfolio%20-%20Senior%20Software%20Engineer%20with%2020%2B%20years%20experience%20https%3A%2F%2Fparagmajithia.github.io" target="_blank" class="share-btn whatsapp" aria-label="Share on WhatsApp">
+          <a href="https://wa.me/?text=Check%20out%20Parag%20Majithia%27s%20portfolio%20-%20Engineering%20Leader%20and%20Solution%20Architect%20with%2022%20years%20experience%20https%3A%2F%2Fparagmajithia.github.io" target="_blank" class="share-btn whatsapp" aria-label="Share on WhatsApp">
             <i data-lucide="message-circle" class="w-4 h-4"></i>
             <span>WhatsApp</span>
           </a>
         </div>
       </div>
       <div class="flex-1 flex justify-center fade-in">
-        <img src="images/Parag2.jpeg" alt="Parag Majithia - Senior Software Engineer and Technical Lead with 20+ years of experience" class="rounded-3xl shadow-2xl max-w-sm md:max-w-md hover:scale-105 transition-transform duration-300">
+        <img src="images/Parag2.jpeg" alt="Parag Majithia - Engineering Leader and Solution Architect" class="rounded-3xl shadow-2xl max-w-sm md:max-w-md hover:scale-105 transition-transform duration-300">
       </div>
     </div>
   </section>
@@ -366,37 +387,94 @@
   <!-- Skills -->
   <section id="skills" class="py-20" style="background-color: var(--bg-primary);">
     <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Technical Skills</h2>
+      <h2 class="text-4xl font-bold text-center mb-4 section-title">Technical Skills</h2>
+      <p class="text-center mb-12 muted">Current focus: .NET, GCP and production agentic AI</p>
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
         <div class="enhanced-card">
           <h3 class="text-xl font-semibold mb-4" style="color: var(--text-accent);">
-            <i data-lucide="code-2" class="w-5 h-5 inline mr-2"></i>Programming Languages
+            <i data-lucide="code-2" class="w-5 h-5 inline mr-2"></i>Languages & Frameworks
           </h3>
           <div class="flex flex-wrap gap-3">
             <span class="skill-tag" style="background-color: rgba(79, 70, 229, 0.1); color: #4f46e5; border-color: rgba(79, 70, 229, 0.2);">
-              <i data-lucide="code" class="w-3 h-3"></i>C# .NET Core
+              <i data-lucide="code" class="w-3 h-3"></i>C# / .NET
             </span>
             <span class="skill-tag" style="background-color: rgba(79, 70, 229, 0.1); color: #4f46e5; border-color: rgba(79, 70, 229, 0.2);">
-              <i data-lucide="coffee" class="w-3 h-3"></i>Java
+              <i data-lucide="database" class="w-3 h-3"></i>T-SQL
             </span>
             <span class="skill-tag" style="background-color: rgba(79, 70, 229, 0.1); color: #4f46e5; border-color: rgba(79, 70, 229, 0.2);">
-              <i data-lucide="script" class="w-3 h-3"></i>JavaScript
+              <i data-lucide="file-code" class="w-3 h-3"></i>Python (AI)
             </span>
             <span class="skill-tag" style="background-color: rgba(79, 70, 229, 0.1); color: #4f46e5; border-color: rgba(79, 70, 229, 0.2);">
-              <i data-lucide="terminal" class="w-3 h-3"></i>Node.js
+              <i data-lucide="layout" class="w-3 h-3"></i>Angular
             </span>
           </div>
         </div>
         <div class="enhanced-card">
           <h3 class="text-xl font-semibold mb-4" style="color: var(--text-accent);">
-            <i data-lucide="database" class="w-5 h-5 inline mr-2"></i>Databases & Storage
+            <i data-lucide="sparkles" class="w-5 h-5 inline mr-2"></i>Agentic AI & LLMs
+          </h3>
+          <div class="flex flex-wrap gap-3">
+            <span class="skill-tag" style="background-color: rgba(14, 116, 144, 0.1); color: #0e7490; border-color: rgba(14, 116, 144, 0.2);">
+              <i data-lucide="bot" class="w-3 h-3"></i>Google ADK
+            </span>
+            <span class="skill-tag" style="background-color: rgba(14, 116, 144, 0.1); color: #0e7490; border-color: rgba(14, 116, 144, 0.2);">
+              <i data-lucide="brain-circuit" class="w-3 h-3"></i>Vertex AI Agent Engine
+            </span>
+            <span class="skill-tag" style="background-color: rgba(14, 116, 144, 0.1); color: #0e7490; border-color: rgba(14, 116, 144, 0.2);">
+              <i data-lucide="plug" class="w-3 h-3"></i>MCP
+            </span>
+            <span class="skill-tag" style="background-color: rgba(14, 116, 144, 0.1); color: #0e7490; border-color: rgba(14, 116, 144, 0.2);">
+              <i data-lucide="book-open" class="w-3 h-3"></i>LLM & RAG
+            </span>
+            <span class="skill-tag" style="background-color: rgba(14, 116, 144, 0.1); color: #0e7490; border-color: rgba(14, 116, 144, 0.2);">
+              <i data-lucide="workflow" class="w-3 h-3"></i>Agent Orchestration
+            </span>
+            <span class="skill-tag" style="background-color: rgba(14, 116, 144, 0.1); color: #0e7490; border-color: rgba(14, 116, 144, 0.2);">
+              <i data-lucide="gauge" class="w-3 h-3"></i>AI Evaluation & Observability
+            </span>
+            <span class="skill-tag" style="background-color: rgba(14, 116, 144, 0.1); color: #0e7490; border-color: rgba(14, 116, 144, 0.2);">
+              <i data-lucide="refresh-cw" class="w-3 h-3"></i>MLOps
+            </span>
+            <span class="skill-tag" style="background-color: rgba(14, 116, 144, 0.1); color: #0e7490; border-color: rgba(14, 116, 144, 0.2);">
+              <i data-lucide="terminal" class="w-3 h-3"></i>Claude Code
+            </span>
+            <span class="skill-tag" style="background-color: rgba(14, 116, 144, 0.1); color: #0e7490; border-color: rgba(14, 116, 144, 0.2);">
+              <i data-lucide="mouse-pointer" class="w-3 h-3"></i>Cursor
+            </span>
+          </div>
+        </div>
+        <div class="enhanced-card">
+          <h3 class="text-xl font-semibold mb-4" style="color: var(--text-accent);">
+            <i data-lucide="blocks" class="w-5 h-5 inline mr-2"></i>Architecture
+          </h3>
+          <div class="flex flex-wrap gap-3">
+            <span class="skill-tag" style="background-color: rgba(139, 92, 246, 0.1); color: #7c3aed; border-color: rgba(139, 92, 246, 0.2);">
+              <i data-lucide="building" class="w-3 h-3"></i>Multi-tenant SaaS
+            </span>
+            <span class="skill-tag" style="background-color: rgba(139, 92, 246, 0.1); color: #7c3aed; border-color: rgba(139, 92, 246, 0.2);">
+              <i data-lucide="share-2" class="w-3 h-3"></i>Event-driven Systems
+            </span>
+            <span class="skill-tag" style="background-color: rgba(139, 92, 246, 0.1); color: #7c3aed; border-color: rgba(139, 92, 246, 0.2);">
+              <i data-lucide="webhook" class="w-3 h-3"></i>API Design
+            </span>
+            <span class="skill-tag" style="background-color: rgba(139, 92, 246, 0.1); color: #7c3aed; border-color: rgba(139, 92, 246, 0.2);">
+              <i data-lucide="key-round" class="w-3 h-3"></i>Auth0 / Entitlements
+            </span>
+            <span class="skill-tag" style="background-color: rgba(139, 92, 246, 0.1); color: #7c3aed; border-color: rgba(139, 92, 246, 0.2);">
+              <i data-lucide="shield" class="w-3 h-3"></i>Tenant Isolation
+            </span>
+            <span class="skill-tag" style="background-color: rgba(139, 92, 246, 0.1); color: #7c3aed; border-color: rgba(139, 92, 246, 0.2);">
+              <i data-lucide="zap" class="w-3 h-3"></i>Caching
+            </span>
+          </div>
+        </div>
+        <div class="enhanced-card">
+          <h3 class="text-xl font-semibold mb-4" style="color: var(--text-accent);">
+            <i data-lucide="database" class="w-5 h-5 inline mr-2"></i>Data & Messaging
           </h3>
           <div class="flex flex-wrap gap-3">
             <span class="skill-tag" style="background-color: rgba(16, 185, 129, 0.1); color: #059669; border-color: rgba(16, 185, 129, 0.2);">
               <i data-lucide="server" class="w-3 h-3"></i>SQL Server
-            </span>
-            <span class="skill-tag" style="background-color: rgba(16, 185, 129, 0.1); color: #059669; border-color: rgba(16, 185, 129, 0.2);">
-              <i data-lucide="leaf" class="w-3 h-3"></i>MongoDB
             </span>
             <span class="skill-tag" style="background-color: rgba(16, 185, 129, 0.1); color: #059669; border-color: rgba(16, 185, 129, 0.2);">
               <i data-lucide="search" class="w-3 h-3"></i>Elasticsearch
@@ -404,78 +482,85 @@
             <span class="skill-tag" style="background-color: rgba(16, 185, 129, 0.1); color: #059669; border-color: rgba(16, 185, 129, 0.2);">
               <i data-lucide="zap" class="w-3 h-3"></i>Redis
             </span>
-          </div>
-        </div>
-        <div class="enhanced-card">
-          <h3 class="text-xl font-semibold mb-4" style="color: var(--text-accent);">
-            <i data-lucide="box" class="w-5 h-5 inline mr-2"></i>Frameworks & Tools
-          </h3>
-          <div class="flex flex-wrap gap-3">
-            <span class="skill-tag" style="background-color: rgba(139, 92, 246, 0.1); color: #7c3aed; border-color: rgba(139, 92, 246, 0.2);">
-              <i data-lucide="layers" class="w-3 h-3"></i>Spring
+            <span class="skill-tag" style="background-color: rgba(16, 185, 129, 0.1); color: #059669; border-color: rgba(16, 185, 129, 0.2);">
+              <i data-lucide="radio" class="w-3 h-3"></i>Pub/Sub
             </span>
-            <span class="skill-tag" style="background-color: rgba(139, 92, 246, 0.1); color: #7c3aed; border-color: rgba(139, 92, 246, 0.2);">
-              <i data-lucide="cube" class="w-3 h-3"></i>EF Core
-            </span>
-            <span class="skill-tag" style="background-color: rgba(139, 92, 246, 0.1); color: #7c3aed; border-color: rgba(139, 92, 246, 0.2);">
-              <i data-lucide="shipping" class="w-3 h-3"></i>Docker
-            </span>
-            <span class="skill-tag" style="background-color: rgba(139, 92, 246, 0.1); color: #7c3aed; border-color: rgba(139, 92, 246, 0.2);">
-              <i data-lucide="kubernetes" class="w-3 h-3"></i>Kubernetes
+            <span class="skill-tag" style="background-color: rgba(16, 185, 129, 0.1); color: #059669; border-color: rgba(16, 185, 129, 0.2);">
+              <i data-lucide="layers" class="w-3 h-3"></i>Dremio
             </span>
           </div>
         </div>
         <div class="enhanced-card">
           <h3 class="text-xl font-semibold mb-4" style="color: var(--text-accent);">
-            <i data-lucide="cloud" class="w-5 h-5 inline mr-2"></i>Cloud & DevOps
+            <i data-lucide="cloud" class="w-5 h-5 inline mr-2"></i>Cloud & Platform
           </h3>
           <div class="flex flex-wrap gap-3">
             <span class="skill-tag" style="background-color: rgba(249, 115, 22, 0.1); color: #ea580c; border-color: rgba(249, 115, 22, 0.2);">
-              <i data-lucide="cloud" class="w-3 h-3"></i>AWS
+              <i data-lucide="cloud" class="w-3 h-3"></i>GCP (GKE, Cloud Run)
             </span>
             <span class="skill-tag" style="background-color: rgba(249, 115, 22, 0.1); color: #ea580c; border-color: rgba(249, 115, 22, 0.2);">
-              <i data-lucide="cloud" class="w-3 h-3"></i>GCP
+              <i data-lucide="lock" class="w-3 h-3"></i>Secret Manager & WIF
             </span>
             <span class="skill-tag" style="background-color: rgba(249, 115, 22, 0.1); color: #ea580c; border-color: rgba(249, 115, 22, 0.2);">
-              <i data-lucide="repeat" class="w-3 h-3"></i>CI/CD
+              <i data-lucide="boxes" class="w-3 h-3"></i>Kubernetes
             </span>
             <span class="skill-tag" style="background-color: rgba(249, 115, 22, 0.1); color: #ea580c; border-color: rgba(249, 115, 22, 0.2);">
-              <i data-lucide="github" class="w-3 h-3"></i>GitHub Actions
+              <i data-lucide="package" class="w-3 h-3"></i>Helm
+            </span>
+            <span class="skill-tag" style="background-color: rgba(249, 115, 22, 0.1); color: #ea580c; border-color: rgba(249, 115, 22, 0.2);">
+              <i data-lucide="scaling" class="w-3 h-3"></i>KEDA
             </span>
           </div>
         </div>
         <div class="enhanced-card">
           <h3 class="text-xl font-semibold mb-4" style="color: var(--text-accent);">
-            <i data-lucide="message-square" class="w-5 h-5 inline mr-2"></i>Integration & Messaging
+            <i data-lucide="history" class="w-5 h-5 inline mr-2"></i>Also Experienced In
           </h3>
           <div class="flex flex-wrap gap-3">
+            <span class="skill-tag" style="background-color: rgba(20, 184, 166, 0.1); color: #0d9488; border-color: rgba(20, 184, 166, 0.2);">
+              <i data-lucide="coffee" class="w-3 h-3"></i>Java
+            </span>
+            <span class="skill-tag" style="background-color: rgba(20, 184, 166, 0.1); color: #0d9488; border-color: rgba(20, 184, 166, 0.2);">
+              <i data-lucide="leaf" class="w-3 h-3"></i>Spring / Hibernate
+            </span>
+            <span class="skill-tag" style="background-color: rgba(20, 184, 166, 0.1); color: #0d9488; border-color: rgba(20, 184, 166, 0.2);">
+              <i data-lucide="terminal" class="w-3 h-3"></i>Node.js
+            </span>
+            <span class="skill-tag" style="background-color: rgba(20, 184, 166, 0.1); color: #0d9488; border-color: rgba(20, 184, 166, 0.2);">
+              <i data-lucide="code" class="w-3 h-3"></i>Go
+            </span>
+            <span class="skill-tag" style="background-color: rgba(20, 184, 166, 0.1); color: #0d9488; border-color: rgba(20, 184, 166, 0.2);">
+              <i data-lucide="database" class="w-3 h-3"></i>Oracle / MySQL
+            </span>
+            <span class="skill-tag" style="background-color: rgba(20, 184, 166, 0.1); color: #0d9488; border-color: rgba(20, 184, 166, 0.2);">
+              <i data-lucide="database" class="w-3 h-3"></i>Cassandra / MongoDB
+            </span>
+            <span class="skill-tag" style="background-color: rgba(20, 184, 166, 0.1); color: #0d9488; border-color: rgba(20, 184, 166, 0.2);">
+              <i data-lucide="activity" class="w-3 h-3"></i>Kafka
+            </span>
             <span class="skill-tag" style="background-color: rgba(20, 184, 166, 0.1); color: #0d9488; border-color: rgba(20, 184, 166, 0.2);">
               <i data-lucide="radio" class="w-3 h-3"></i>RabbitMQ
             </span>
             <span class="skill-tag" style="background-color: rgba(20, 184, 166, 0.1); color: #0d9488; border-color: rgba(20, 184, 166, 0.2);">
-              <i data-lucide="activity" class="w-3 h-3"></i>Apache Kafka
+              <i data-lucide="cloud" class="w-3 h-3"></i>AWS
             </span>
             <span class="skill-tag" style="background-color: rgba(20, 184, 166, 0.1); color: #0d9488; border-color: rgba(20, 184, 166, 0.2);">
-              <i data-lucide="arrows-repeat" class="w-3 h-3"></i>Spring-AMQP
+              <i data-lucide="container" class="w-3 h-3"></i>Docker
             </span>
-          </div>
-        </div>
-        <div class="enhanced-card">
-          <h3 class="text-xl font-semibold mb-4" style="color: var(--text-accent);">
-            <i data-lucide="eye" class="w-5 h-5 inline mr-2"></i>Observability & Testing
-          </h3>
-          <div class="flex flex-wrap gap-3">
-            <span class="skill-tag" style="background-color: rgba(236, 72, 153, 0.1); color: #db2777; border-color: rgba(236, 72, 153, 0.2);">
-              <i data-lucide="line-chart" class="w-3 h-3"></i>New Relic
+            <span class="skill-tag" style="background-color: rgba(20, 184, 166, 0.1); color: #0d9488; border-color: rgba(20, 184, 166, 0.2);">
+              <i data-lucide="github" class="w-3 h-3"></i>GitHub Actions
             </span>
-            <span class="skill-tag" style="background-color: rgba(236, 72, 153, 0.1); color: #db2777; border-color: rgba(236, 72, 153, 0.2);">
-              <i data-lucide="bar-chart" class="w-3 h-3"></i>Prometheus
+            <span class="skill-tag" style="background-color: rgba(20, 184, 166, 0.1); color: #0d9488; border-color: rgba(20, 184, 166, 0.2);">
+              <i data-lucide="line-chart" class="w-3 h-3"></i>New Relic / AppDynamics
             </span>
-            <span class="skill-tag" style="background-color: rgba(236, 72, 153, 0.1); color: #db2777; border-color: rgba(236, 72, 153, 0.2);">
-              <i data-lucide="check-circle" class="w-3 h-3"></i>JUnit
+            <span class="skill-tag" style="background-color: rgba(20, 184, 166, 0.1); color: #0d9488; border-color: rgba(20, 184, 166, 0.2);">
+              <i data-lucide="bar-chart" class="w-3 h-3"></i>Prometheus / Grafana
             </span>
-            <span class="skill-tag" style="background-color: rgba(236, 72, 153, 0.1); color: #db2777; border-color: rgba(236, 72, 153, 0.2);">
-              <i data-lucide="shield-check" class="w-3 h-3"></i>Mockito
+            <span class="skill-tag" style="background-color: rgba(20, 184, 166, 0.1); color: #0d9488; border-color: rgba(20, 184, 166, 0.2);">
+              <i data-lucide="check-circle" class="w-3 h-3"></i>JUnit / Mockito
+            </span>
+            <span class="skill-tag" style="background-color: rgba(20, 184, 166, 0.1); color: #0d9488; border-color: rgba(20, 184, 166, 0.2);">
+              <i data-lucide="timer" class="w-3 h-3"></i>Gatling / JMeter
             </span>
           </div>
         </div>
@@ -486,102 +571,171 @@
   <!-- Experience -->
   <section id="experience" class="py-20" style="background-color: var(--bg-secondary);">
     <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Professional Experience</h2>
+      <h2 class="text-4xl font-bold text-center mb-12 section-title">Professional Experience</h2>
       <div class="timeline">
         <div class="timeline-item">
           <div class="enhanced-card">
-            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3 gap-2">
               <div>
-                <h3 class="text-xl font-semibold" style="color: var(--text-accent);">Executive Director</h3>
-                <p class="text-gray-600 font-medium">MSCI Private Limited</p>
+                <h3 class="text-xl font-semibold" style="color: var(--text-accent);">Executive Director · Software Lead</h3>
+                <p class="font-medium muted">MSCI Inc. · Mumbai</p>
               </div>
-              <span class="text-sm font-medium px-3 py-1 rounded-full" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Mar 2025 – Present</span>
+              <span class="text-sm font-medium px-3 py-1 rounded-full self-start" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Mar 2025 – Present</span>
             </div>
-            <p class="text-gray-700">Leading Total Plan Private Capital solutions team in India, focusing on advanced platform development with SQL Server, C# .NET, EF Core, and cloud pipelines.</p>
+            <p class="body-text">Multi-tenant SaaS platform for institutional portfolio management, accounting and reporting. Leading a team of 9 and coordinating with QA and SRE while staying hands-on.</p>
+            <ul class="list-disc pl-5 mt-3 space-y-1 body-text">
+              <li>Architected and delivered a conversational AI capability using Google ADK, Vertex AI Agent Engine and MCP, including authentication and access control for agentic clients.</li>
+              <li>Take AI releases to production through firm-wide evaluation and observability tooling, with every release run and validated first.</li>
+              <li>Delivered the first version of the client-facing REST API with synchronous and asynchronous reporting patterns and reusable API standards.</li>
+              <li>Significantly improved performance of client-facing Excel analytics through request batching and controlled parallelism.</li>
+              <li>Redesigned distributed job processing and added resilience and database performance improvements.</li>
+              <li>Built an event-driven integration layer on Pub/Sub supporting caching and multiple downstream initiatives.</li>
+              <li>Designing identity, caching and tenant isolation with Auth0 and Redis; evaluating architecture options for regional expansion.</li>
+              <li>Driving AI-assisted engineering adoption through shared agent skills, design standards and workflow automation.</li>
+            </ul>
+            <p class="text-sm mt-3 muted"><span class="font-semibold">Stack:</span> C#/.NET, T-SQL, Python, Angular, GCP (GKE, Cloud Run), Kubernetes, Helm, KEDA, Pub/Sub, Redis, Auth0, Dremio</p>
           </div>
         </div>
         <div class="timeline-item">
           <div class="enhanced-card">
-            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3 gap-2">
               <div>
-                <h3 class="text-xl font-semibold" style="color: var(--text-accent);">Senior Director Solutions Architect</h3>
-                <p class="text-gray-600 font-medium">Viacom18 Media Private Limited</p>
+                <h3 class="text-xl font-semibold" style="color: var(--text-accent);">Senior Director, Solutions Architect</h3>
+                <p class="font-medium muted">Viacom18 Media (JioCinema) · Mumbai</p>
               </div>
-              <span class="text-sm font-medium px-3 py-1 rounded-full" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Sep 2022 – Feb 2025</span>
+              <span class="text-sm font-medium px-3 py-1 rounded-full self-start" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Sep 2022 – Feb 2025</span>
             </div>
-            <p class="text-gray-700">Led migration of media catalog from Voot to Jiocinema OTT, optimized Elasticsearch costs, and implemented CI/CD with GitHub Actions using Node.js, GCP, Kubernetes.</p>
+            <ul class="list-disc pl-5 mt-3 space-y-1 body-text">
+              <li>Led the complete migration of the media catalog from the Voot OTT backend to the JioCinema OTT backend.</li>
+              <li>Led the OTT content management platform, designing deliveries built by 6 developers and 3 QA.</li>
+              <li>Delivered backend changes for chips design, auto-preview, automated media metadata updates and multi-cam / 360° views.</li>
+              <li>Reduced Elasticsearch cost by optimising queries and defining the scaling ladder for peak load.</li>
+              <li>Moved CI/CD from Azure DevOps to GitHub Actions and secrets to GCP Secret Manager.</li>
+            </ul>
+            <p class="text-sm mt-3 muted"><span class="font-semibold">Stack:</span> Node.js, Express, Go, Elasticsearch, Redis, RabbitMQ, GCP, AWS, Kubernetes, Akamai</p>
           </div>
         </div>
         <div class="timeline-item">
           <div class="enhanced-card">
-            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3 gap-2">
               <div>
                 <h3 class="text-xl font-semibold" style="color: var(--text-accent);">Technical Lead</h3>
-                <p class="text-gray-600 font-medium">Trafigura Global Services</p>
+                <p class="font-medium muted">Trafigura Global Services · Mumbai</p>
               </div>
-              <span class="text-sm font-medium px-3 py-1 rounded-full" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Aug 2019 – Sep 2022</span>
+              <span class="text-sm font-medium px-3 py-1 rounded-full self-start" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Aug 2019 – Sep 2022</span>
             </div>
-            <p class="text-gray-700">Developed claims module for commodity trading platform, enhanced centralized data platform using Spring, Java, Oracle SQL, Hibernate, and Python.</p>
+            <ul class="list-disc pl-5 mt-3 space-y-1 body-text">
+              <li>Led, developed and launched a new claims module for the physical commodity trading platform.</li>
+              <li>Led enhancements to the centralised data platform serving logistics, trade management, claims, orders and pricing.</li>
+            </ul>
+            <p class="text-sm mt-3 muted"><span class="font-semibold">Stack:</span> Java, Spring, Hibernate, Oracle, Python</p>
           </div>
         </div>
         <div class="timeline-item">
           <div class="enhanced-card">
-            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3 gap-2">
               <div>
                 <h3 class="text-xl font-semibold" style="color: var(--text-accent);">Senior Principal Engineer</h3>
-                <p class="text-gray-600 font-medium">Network 18</p>
+                <p class="font-medium muted">Network18 (Moneycontrol) · Mumbai</p>
               </div>
-              <span class="text-sm font-medium px-3 py-1 rounded-full" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Apr 2017 – Aug 2019</span>
+              <span class="text-sm font-medium px-3 py-1 rounded-full self-start" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Apr 2017 – Aug 2019</span>
             </div>
-            <p class="text-gray-700">Launched MoneyControl Transact app from scratch, revamped feed systems with Apache Kafka, and designed data management platform on GCP.</p>
+            <ul class="list-disc pl-5 mt-3 space-y-1 body-text">
+              <li>Launched Moneycontrol Transact from scratch as solution architect, developer and manager.</li>
+              <li>Implemented a single sign-on gateway across Moneycontrol applications.</li>
+              <li>Revamped BSE and NSE market feed processing with Kafka, Cassandra and Redis on AWS.</li>
+              <li>Designed an audience-segmentation data platform using BigQuery, Bigtable and App Engine.</li>
+            </ul>
+            <p class="text-sm mt-3 muted"><span class="font-semibold">Stack:</span> Java 8, Spring, Kafka, Cassandra, Redis, MySQL, MS SQL, AWS, GCP</p>
           </div>
         </div>
         <div class="timeline-item">
           <div class="enhanced-card">
-            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3 gap-2">
               <div>
-                <h3 class="text-xl font-semibold" style="color: var(--text-accent);">Associate</h3>
-                <p class="text-gray-600 font-medium">J.P. Morgan</p>
+                <h3 class="text-xl font-semibold" style="color: var(--text-accent);">Associate (Application Developer)</h3>
+                <p class="font-medium muted">J.P. Morgan Services India · Mumbai</p>
               </div>
-              <span class="text-sm font-medium px-3 py-1 rounded-full" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Sep 2014 – Apr 2017</span>
+              <span class="text-sm font-medium px-3 py-1 rounded-full self-start" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Sep 2014 – Apr 2017</span>
             </div>
-            <p class="text-gray-700">Built integration platform with Mule ESB, implemented REST services for fund websites, and set up monitoring with Splunk and App Dynamics.</p>
+            <ul class="list-disc pl-5 mt-3 space-y-1 body-text">
+              <li>Built a Mule ESB integration platform for credit-product risk and P&amp;L figures on a trader desktop.</li>
+              <li>Implemented distributed caching with GemFire and monitoring with AppDynamics, Splunk and Keynote.</li>
+              <li>Led REST services for the global funds website: registration, authentication, profiles and CRM integration.</li>
+            </ul>
+            <p class="text-sm mt-3 muted"><span class="font-semibold">Stack:</span> Java, Spring, Mule ESB, GemFire, Tibco, Oracle, Splunk</p>
           </div>
         </div>
         <div class="timeline-item">
           <div class="enhanced-card">
-            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3 gap-2">
               <div>
                 <h3 class="text-xl font-semibold" style="color: var(--text-accent);">Senior Technical Lead</h3>
-                <p class="text-gray-600 font-medium">Dion Global Solutions</p>
+                <p class="font-medium muted">Dion Global Solutions (Religare) · Mumbai</p>
               </div>
-              <span class="text-sm font-medium px-3 py-1 rounded-full" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Mar 2012 – Sep 2014</span>
+              <span class="text-sm font-medium px-3 py-1 rounded-full self-start" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Mar 2012 – Sep 2014</span>
             </div>
-            <p class="text-gray-700">Delivered browser-based OTC derivatives pricing solution, integrated liquidity providers, and implemented FIX protocol for trade execution using Java, Spring, and messaging systems.</p>
+            <ul class="list-disc pl-5 mt-3 space-y-1 body-text">
+              <li>Delivered a browser-based solution for OTC derivative pricing, risk analysis and options trading.</li>
+              <li>Integrated liquidity providers into an FX request-for-quote system with order booking and trade execution.</li>
+            </ul>
+            <p class="text-sm mt-3 muted"><span class="font-semibold">Stack:</span> Java, Spring, RabbitMQ, MySQL, FIX protocol</p>
           </div>
         </div>
         <div class="timeline-item">
           <div class="enhanced-card">
-            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3 gap-2">
               <div>
                 <h3 class="text-xl font-semibold" style="color: var(--text-accent);">Team Lead</h3>
-                <p class="text-gray-600 font-medium">Nomura Services India</p>
+                <p class="font-medium muted">Nomura (ex-Lehman Brothers) · Mumbai</p>
               </div>
-              <span class="text-sm font-medium px-3 py-1 rounded-full" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Feb 2006 – Mar 2012</span>
+              <span class="text-sm font-medium px-3 py-1 rounded-full self-start" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Feb 2006 – Mar 2012</span>
             </div>
-            <p class="text-gray-700">Enhanced security lending front-end system with Java Swing, implemented batch processes for reporting, and developed middle office applications using Sybase and Perl scripting.</p>
+            <ul class="list-disc pl-5 mt-3 space-y-1 body-text">
+              <li>Enhanced the securities lending front-office application for borrows, loans and repo trades.</li>
+              <li>Delivered end-of-day and intraday batch processes and middle-office settlement messaging.</li>
+            </ul>
+            <p class="text-sm mt-3 muted"><span class="font-semibold">Stack:</span> Java, Swing, Spring, Hibernate, Sybase, Perl, Unix</p>
           </div>
         </div>
         <div class="timeline-item">
           <div class="enhanced-card">
-            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3 gap-2">
               <div>
-                <h3 class="text-xl font-semibold" style="color: var(--text-accent);">Associate Tech</h3>
-                <p class="text-gray-600 font-medium">Sapient Corporation</p>
+                <h3 class="text-xl font-semibold" style="color: var(--text-accent);">Associate</h3>
+                <p class="font-medium muted">Sapient Corporation</p>
               </div>
-              <span class="text-sm font-medium px-3 py-1 rounded-full" style="background-color: var(--bg-tertiary); color: var(--text-accent);">June 2004 – Feb 2006</span>
+              <span class="text-sm font-medium px-3 py-1 rounded-full self-start" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Jun 2004 – Feb 2006</span>
             </div>
-            <p class="text-gray-700">Created QA framework for hedge fund systems, developed full-stack Honda accessory website with C++, VB.NET, and MS SQL, and implemented automated testing and reconciliation processes.</p>
+            <p class="body-text">Created a QA framework for a hedge fund's middle-office system and built a full-stack website for an automobile client.</p>
+            <p class="text-sm mt-3 muted"><span class="font-semibold">Stack:</span> C++, Perl, VB.NET, ASP.NET, MS SQL</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="py-20" style="background-color: var(--bg-primary);">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12 section-title">Education</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="enhanced-card md:col-span-3">
+          <div class="flex items-center justify-between flex-wrap gap-2 mb-2">
+            <h3 class="text-xl font-semibold" style="color: var(--text-accent);"><i data-lucide="sparkles" class="w-5 h-5 inline mr-2"></i>Executive PG Programme in Applied AI and Agentic AI</h3>
+            <span class="text-sm font-medium px-3 py-1 rounded-full" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Aug 2026 · 93.71%</span>
+          </div>
+          <p class="font-medium muted mb-2">IIIT Bangalore (via upGrad)</p>
+          <p class="body-text">Capstones: MLOps for predictive maintenance, and multi-agent decision support built with Google ADK.</p>
+        </div>
+        <div class="enhanced-card md:col-span-3 md:grid md:grid-cols-2 gap-6">
+          <div>
+            <h3 class="text-lg font-semibold" style="color: var(--text-accent);">PGDBA (Finance)</h3>
+            <p class="muted">Symbiosis, Pune · 2007</p>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold" style="color: var(--text-accent);">B.E. (Information Technology)</h3>
+            <p class="muted">PVPP College of Engineering, Mumbai · 2004</p>
           </div>
         </div>
       </div>
@@ -591,7 +745,7 @@
   <!-- Leisure Projects -->
   <section id="leisure" class="py-20" style="background-color: var(--bg-primary);">
     <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Leisure Projects</h2>
+      <h2 class="text-4xl font-bold text-center mb-12 section-title">Leisure Projects</h2>
       <div class="grid md:grid-cols-2 gap-8">
         <a href="https://github.com/paragmajithia/iceberg-spark-sqlserver" target="_blank" class="p-6 bg-gradient-to-br from-blue-50 to-indigo-100 rounded-xl shadow-lg card-hover" aria-label="View Big Data Analytics project on GitHub">
           <div class="flex items-center gap-3 mb-4">
@@ -610,7 +764,7 @@
         <div class="p-6 bg-gradient-to-br from-purple-50 to-violet-100 rounded-xl shadow-lg card-hover">
           <h3 class="text-xl font-bold mb-4 text-violet-600">Oracle Cloud Certification</h3>
           <img src="images/oci-certificate.png" class="w-20 mb-4 rounded" alt="Oracle Cloud Infrastructure 2021 Certified Architect Associate certificate - OCI certification demonstrating cloud architecture expertise">
-          <p class="text-gray-700">Oracle Cloud Infrastructure 2021 Certified Architect Associate - Demonstrating expertise in cloud architecture.</p>
+          <p class="text-gray-700">Oracle Cloud Infrastructure Foundations (2021) and Architect Associate (2022) - Demonstrating expertise in cloud architecture.</p>
         </div>
         <div class="p-6 bg-gradient-to-br from-orange-50 to-red-100 rounded-xl shadow-lg card-hover">
           <h3 class="text-xl font-bold mb-4 text-red-600">TechGig Competition</h3>
@@ -624,27 +778,40 @@
   <!-- Certificates -->
   <section id="certificates" class="py-20" style="background-color: var(--bg-secondary);">
     <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Corporate Certificates</h2>
+      <h2 class="text-4xl font-bold text-center mb-12 section-title">Certificates &amp; Achievements</h2>
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="p-6 rounded-xl shadow-lg card-hover border-2 border-indigo-400" style="background-color: var(--card-bg);">
+          <span class="text-xs font-bold uppercase tracking-wide px-2 py-1 rounded-full bg-amber-400 text-gray-900">Latest</span>
+          <h3 class="text-xl font-bold text-indigo-600 mt-3 mb-2">Executive PG in Applied AI &amp; Agentic AI</h3>
+          <p class="muted">2026 - IIIT Bangalore (via upGrad), 93.71%. Capstones in MLOps and multi-agent systems with Google ADK.</p>
+          <div class="flex gap-4 mt-4 text-sm font-semibold">
+            <a href="pdfs/AppliedAI-AgenticAI-Certificate.pdf" target="_blank" rel="noopener" class="text-indigo-600 hover:underline">View certificate</a>
+            <a href="pdfs/AppliedAI-AgenticAI-Scorecard.pdf" target="_blank" rel="noopener" class="text-indigo-600 hover:underline">View scorecard</a>
+          </div>
+        </div>
+        <div class="p-6 rounded-xl shadow-lg card-hover" style="background-color: var(--card-bg);">
+          <h3 class="text-xl font-bold text-indigo-600 mb-2">Oracle Cloud Infrastructure</h3>
+          <p class="muted">2021-2022 - Foundations (Dec 2021) and Architect Associate (Jan 2022).</p>
+        </div>
         <a href="pdfs/GoogleMachineLearningBootcamp.pdf" download class="p-6 rounded-xl shadow-lg card-hover" style="background-color: var(--card-bg);">
           <h3 class="text-xl font-bold text-indigo-600 mb-2">Google Machine Learning Bootcamp</h3>
-          <p class="text-gray-600">2019 - Advanced machine learning techniques and applications.</p>
+          <p class="muted">2019 - Advanced machine learning techniques and applications.</p>
         </a>
         <a href="pdfs/Techgig2017-2019.pdf" download class="p-6 rounded-xl shadow-lg card-hover" style="background-color: var(--card-bg);">
           <h3 class="text-xl font-bold text-indigo-600 mb-2">Techgig Code Gladiators</h3>
-          <p class="text-gray-600">2017–2019 Finalist - Competitive coding excellence.</p>
+          <p class="muted">2017–2019 Finalist - Competitive coding excellence.</p>
         </a>
         <a href="pdfs/Jpmorgan-DriveAward.pdf" download class="p-6 rounded-xl shadow-lg card-hover" style="background-color: var(--card-bg);">
           <h3 class="text-xl font-bold text-indigo-600 mb-2">JP Morgan Global Tech Drive</h3>
-          <p class="text-gray-600">2015 - Innovation in financial technology solutions.</p>
+          <p class="muted">2015 - Innovation in financial technology solutions.</p>
         </a>
         <a href="pdfs/JPMorgan-AppSecChampion.pdf" download class="p-6 rounded-xl shadow-lg card-hover" style="background-color: var(--card-bg);">
           <h3 class="text-xl font-bold text-indigo-600 mb-2">JP Morgan AppSec Champion</h3>
-          <p class="text-gray-600">2015 - Application security expertise and leadership.</p>
+          <p class="muted">2015 - Application security expertise and leadership.</p>
         </a>
         <a href="pdfs/LehmanMonthlyAward.pdf" download class="p-6 rounded-xl shadow-lg card-hover" style="background-color: var(--card-bg);">
           <h3 class="text-xl font-bold text-indigo-600 mb-2">Lehman Brothers Achievers Award</h3>
-          <p class="text-gray-600">2006 - Outstanding contribution to the organization.</p>
+          <p class="muted">2006 - Outstanding contribution to the organization.</p>
         </a>
       </div>
     </div>
@@ -653,7 +820,7 @@
   <!-- Philanthropy -->
   <section id="philanthropy" class="py-20" style="background-color: var(--bg-primary);">
     <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Philanthropy</h2>
+      <h2 class="text-4xl font-bold text-center mb-12 section-title">Philanthropy</h2>
       <div class="grid md:grid-cols-3 gap-8">
         <div class="p-6 bg-gradient-to-br from-blue-50 to-indigo-100 rounded-xl shadow-lg card-hover">
           <img src="images/pvpp_Jan2025.jpg" class="rounded-lg mb-4 w-full h-32 object-cover" alt="PVPP College">
@@ -680,13 +847,16 @@
   <!-- Footer -->
   <footer class="text-white py-8" style="background: var(--footer-bg);">
     <div class="max-w-7xl mx-auto px-6 text-center">
-      <p class="text-lg mb-4">&copy; 2025 Parag Majithia. All rights reserved.</p>
+      <p class="text-lg mb-4">&copy; 2026 Parag Majithia. All rights reserved.</p>
       <div class="flex justify-center space-x-6">
         <a href="https://www.linkedin.com/in/parag-majithia/" target="_blank" class="hover:text-yellow-300 transition" aria-label="Connect with Parag Majithia on LinkedIn">
           <i data-lucide="linkedin" class="w-6 h-6" aria-hidden="true"></i>
         </a>
         <a href="https://github.com/paragmajithia" target="_blank" class="hover:text-yellow-300 transition" aria-label="View Parag Majithia's GitHub profile">
           <i data-lucide="github" class="w-6 h-6" aria-hidden="true"></i>
+        </a>
+        <a href="https://paragmajithia.com/blog/" target="_blank" rel="noopener" class="hover:text-yellow-300 transition" aria-label="Read Parag Majithia's tech blog">
+          <i data-lucide="pen-line" class="w-6 h-6" aria-hidden="true"></i>
         </a>
         <a href="mailto:parag.majithia@gmail.com" class="hover:text-yellow-300 transition" aria-label="Send email to Parag Majithia">
           <i data-lucide="mail" class="w-6 h-6" aria-hidden="true"></i>
@@ -710,8 +880,7 @@
     // Dark/Light Mode Toggle
     const themeToggle = document.getElementById('theme-toggle');
     const html = document.documentElement;
-    const themeIcon = themeToggle.querySelector('i');
-
+    
     // Check for saved theme preference or default to light mode
     const currentTheme = localStorage.getItem('theme') || 'light';
     html.setAttribute('data-theme', currentTheme);
@@ -725,13 +894,12 @@
       html.setAttribute('data-theme', newTheme);
       localStorage.setItem('theme', newTheme);
       updateThemeIcon(newTheme);
-
-      // Re-initialize Lucide icons to update colors
       lucide.createIcons();
     });
 
     function updateThemeIcon(theme) {
-      themeIcon.setAttribute('data-lucide', theme === 'light' ? 'moon' : 'sun');
+      // lucide.createIcons() swaps <i> for <svg>, so rebuild the icon element each time
+      themeToggle.innerHTML = '<i data-lucide="' + (theme === 'light' ? 'moon' : 'sun') + '" class="w-5 h-5" aria-hidden="true"></i>';
     }
 
     // Initialize Lucide icons
