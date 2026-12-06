@@ -144,6 +144,13 @@
     .body-text { color: var(--text-primary); opacity: 0.9; }
     .hero-bg h3, .hero-bg h1, .hero-bg p { text-shadow: none; }
 
+    /* Collapsible older roles */
+    .older-role summary { list-style: none; }
+    .older-role summary::-webkit-details-marker { display: none; }
+    .older-role summary::after { content: '+ Details'; font-size: 12px; color: var(--text-accent); font-weight: 600; margin-top: 4px; display: block; }
+    .older-role[open] summary::after { content: '– Hide'; }
+    @media (min-width: 768px) { .older-role summary { padding-right: 0; } }
+
     .gradient-bg { background: var(--gradient-bg); }
     .hero-bg { background: var(--gradient-bg); }
     .card-hover:hover { transform: translateY(-5px); box-shadow: 0 10px 25px var(--shadow-color); }
@@ -280,7 +287,7 @@
   <section id="home" class="hero-bg text-white py-32">
     <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12 px-6">
       <div class="flex-1 space-y-6 fade-in">
-        <h3 class="text-xl md:text-2xl">Hi 👋, I'm</h3>
+        <h3 class="text-sm md:text-base uppercase tracking-widest text-amber-300 font-semibold">Mumbai, India</h3>
         <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">
           <span class="text-white">Parag Majithia</span><br>
           <span class="text-amber-400">Engineering Leader &amp; Solution Architect</span>
@@ -290,6 +297,7 @@
         </p>
         <div class="flex flex-col sm:flex-row gap-4 pt-6">
           <a href="pdfs/resume-masked.pdf" download="Parag-Majithia-Resume-2026.pdf" class="px-6 py-3 bg-white text-indigo-600 rounded-lg shadow-lg hover:bg-indigo-50 transition font-semibold border-2 border-white hover:border-indigo-300 text-center">Download Resume</a>
+          <a href="mailto:parag.majithia@gmail.com" class="px-6 py-3 bg-amber-400 text-gray-900 rounded-lg shadow-lg hover:bg-amber-300 transition font-semibold text-center">Contact Me</a>
           <a href="https://www.linkedin.com/in/parag-majithia/" target="_blank" class="px-6 py-3 bg-white/20 backdrop-blur-sm border-2 border-white text-white rounded-lg hover:bg-white hover:text-indigo-600 transition font-semibold text-center">View LinkedIn</a>
         </div>
         <div class="flex flex-wrap gap-2 pt-2">
@@ -302,6 +310,16 @@
       <div class="flex-1 flex justify-center fade-in">
         <img src="images/Parag2.jpeg" alt="Parag Majithia - Engineering Leader and Solution Architect" class="rounded-3xl shadow-2xl max-w-sm md:max-w-md hover:scale-105 transition-transform duration-300">
       </div>
+    </div>
+  </section>
+
+    <!-- Highlights -->
+  <section aria-label="Highlights" style="background-color: var(--bg-secondary); border-bottom: 1px solid var(--border-color);">
+    <div class="max-w-7xl mx-auto px-6 py-8 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+      <div><div class="text-3xl font-extrabold" style="color: var(--text-accent);">22</div><div class="text-sm muted">Years building platforms</div></div>
+      <div><div class="text-3xl font-extrabold" style="color: var(--text-accent);">9</div><div class="text-sm muted">Engineers led at MSCI</div></div>
+      <div><div class="text-3xl font-extrabold" style="color: var(--text-accent);">3</div><div class="text-sm muted">Industries: finance, commodities, media</div></div>
+      <div><div class="text-3xl font-extrabold" style="color: var(--text-accent);">93.71%</div><div class="text-sm muted">PG in Applied &amp; Agentic AI</div></div>
     </div>
   </section>
 
@@ -492,7 +510,8 @@
   <!-- Experience -->
   <section id="experience" class="py-20" style="background-color: var(--bg-secondary);">
     <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-4xl font-bold text-center mb-12 section-title">Professional Experience</h2>
+      <h2 class="text-4xl font-bold text-center mb-4 section-title">Professional Experience</h2>
+      <p class="text-center mb-12 muted">Recent roles in detail; earlier roles expand on click</p>
       <div class="timeline">
         <div class="timeline-item">
           <div class="enhanced-card">
@@ -553,14 +572,15 @@
           </div>
         </div>
         <div class="timeline-item">
-          <div class="enhanced-card">
-            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3 gap-2">
+          <details class="enhanced-card older-role">
+            <summary class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 cursor-pointer">
               <div>
-                <h3 class="text-xl font-semibold" style="color: var(--text-accent);">Senior Principal Engineer</h3>
+                <h3 class="text-lg font-semibold" style="color: var(--text-accent);">Senior Principal Engineer</h3>
                 <p class="font-medium muted">Network18 (Moneycontrol) · Mumbai</p>
               </div>
-              <span class="text-sm font-medium px-3 py-1 rounded-full self-start" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Apr 2017 – Aug 2019</span>
-            </div>
+              <span class="text-sm font-medium px-3 py-1 rounded-full self-start whitespace-nowrap" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Apr 2017 – Aug 2019</span>
+            </summary>
+            <div class="mt-3">
             <ul class="list-disc pl-5 mt-3 space-y-1 body-text">
               <li>Launched Moneycontrol Transact from scratch as solution architect, developer and manager.</li>
               <li>Implemented a single sign-on gateway across Moneycontrol applications.</li>
@@ -568,69 +588,78 @@
               <li>Designed an audience-segmentation data platform using BigQuery, Bigtable and App Engine.</li>
             </ul>
             <p class="text-sm mt-3 muted"><span class="font-semibold">Stack:</span> Java 8, Spring, Kafka, Cassandra, Redis, MySQL, MS SQL, AWS, GCP</p>
-          </div>
+            </div>
+          </details>
         </div>
         <div class="timeline-item">
-          <div class="enhanced-card">
-            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3 gap-2">
+          <details class="enhanced-card older-role">
+            <summary class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 cursor-pointer">
               <div>
-                <h3 class="text-xl font-semibold" style="color: var(--text-accent);">Associate (Application Developer)</h3>
+                <h3 class="text-lg font-semibold" style="color: var(--text-accent);">Associate (Application Developer)</h3>
                 <p class="font-medium muted">J.P. Morgan Services India · Mumbai</p>
               </div>
-              <span class="text-sm font-medium px-3 py-1 rounded-full self-start" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Sep 2014 – Apr 2017</span>
-            </div>
+              <span class="text-sm font-medium px-3 py-1 rounded-full self-start whitespace-nowrap" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Sep 2014 – Apr 2017</span>
+            </summary>
+            <div class="mt-3">
             <ul class="list-disc pl-5 mt-3 space-y-1 body-text">
               <li>Built a Mule ESB integration platform for credit-product risk and P&amp;L figures on a trader desktop.</li>
               <li>Implemented distributed caching with GemFire and monitoring with AppDynamics, Splunk and Keynote.</li>
               <li>Led REST services for the global funds website: registration, authentication, profiles and CRM integration.</li>
             </ul>
             <p class="text-sm mt-3 muted"><span class="font-semibold">Stack:</span> Java, Spring, Mule ESB, GemFire, Tibco, Oracle, Splunk</p>
-          </div>
+            </div>
+          </details>
         </div>
         <div class="timeline-item">
-          <div class="enhanced-card">
-            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3 gap-2">
+          <details class="enhanced-card older-role">
+            <summary class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 cursor-pointer">
               <div>
-                <h3 class="text-xl font-semibold" style="color: var(--text-accent);">Senior Technical Lead</h3>
+                <h3 class="text-lg font-semibold" style="color: var(--text-accent);">Senior Technical Lead</h3>
                 <p class="font-medium muted">Dion Global Solutions (Religare) · Mumbai</p>
               </div>
-              <span class="text-sm font-medium px-3 py-1 rounded-full self-start" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Mar 2012 – Sep 2014</span>
-            </div>
+              <span class="text-sm font-medium px-3 py-1 rounded-full self-start whitespace-nowrap" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Mar 2012 – Sep 2014</span>
+            </summary>
+            <div class="mt-3">
             <ul class="list-disc pl-5 mt-3 space-y-1 body-text">
               <li>Delivered a browser-based solution for OTC derivative pricing, risk analysis and options trading.</li>
               <li>Integrated liquidity providers into an FX request-for-quote system with order booking and trade execution.</li>
             </ul>
             <p class="text-sm mt-3 muted"><span class="font-semibold">Stack:</span> Java, Spring, RabbitMQ, MySQL, FIX protocol</p>
-          </div>
+            </div>
+          </details>
         </div>
         <div class="timeline-item">
-          <div class="enhanced-card">
-            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3 gap-2">
+          <details class="enhanced-card older-role">
+            <summary class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 cursor-pointer">
               <div>
-                <h3 class="text-xl font-semibold" style="color: var(--text-accent);">Team Lead</h3>
+                <h3 class="text-lg font-semibold" style="color: var(--text-accent);">Team Lead</h3>
                 <p class="font-medium muted">Nomura (ex-Lehman Brothers) · Mumbai</p>
               </div>
-              <span class="text-sm font-medium px-3 py-1 rounded-full self-start" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Feb 2006 – Mar 2012</span>
-            </div>
+              <span class="text-sm font-medium px-3 py-1 rounded-full self-start whitespace-nowrap" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Feb 2006 – Mar 2012</span>
+            </summary>
+            <div class="mt-3">
             <ul class="list-disc pl-5 mt-3 space-y-1 body-text">
               <li>Enhanced the securities lending front-office application for borrows, loans and repo trades.</li>
               <li>Delivered end-of-day and intraday batch processes and middle-office settlement messaging.</li>
             </ul>
             <p class="text-sm mt-3 muted"><span class="font-semibold">Stack:</span> Java, Swing, Spring, Hibernate, Sybase, Perl, Unix</p>
-          </div>
+            </div>
+          </details>
         </div>
         <div class="timeline-item">
-          <div class="enhanced-card">
-            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3 gap-2">
+          <details class="enhanced-card older-role">
+            <summary class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 cursor-pointer">
               <div>
-                <h3 class="text-xl font-semibold" style="color: var(--text-accent);">Associate</h3>
+                <h3 class="text-lg font-semibold" style="color: var(--text-accent);">Associate</h3>
                 <p class="font-medium muted">Sapient Corporation</p>
               </div>
-              <span class="text-sm font-medium px-3 py-1 rounded-full self-start" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Jun 2004 – Feb 2006</span>
-            </div>
+              <span class="text-sm font-medium px-3 py-1 rounded-full self-start whitespace-nowrap" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Jun 2004 – Feb 2006</span>
+            </summary>
+            <div class="mt-3">
             <p class="body-text">Created a QA framework for a hedge fund's middle-office system and built a full-stack website for an automobile client.</p>
             <p class="text-sm mt-3 muted"><span class="font-semibold">Stack:</span> C++, Perl, VB.NET, ASP.NET, MS SQL</p>
-          </div>
+            </div>
+          </details>
         </div>
       </div>
     </div>
@@ -666,7 +695,7 @@
   <!-- Leisure Projects -->
   <section id="leisure" class="py-20" style="background-color: var(--bg-primary);">
     <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-4xl font-bold text-center mb-12 section-title">Leisure Projects</h2>
+      <h2 class="text-4xl font-bold text-center mb-12 section-title">Projects</h2>
       <div class="grid md:grid-cols-2 gap-8">
         <a href="https://github.com/paragmajithia/iceberg-spark-sqlserver" target="_blank" class="p-6 bg-gradient-to-br from-blue-50 to-indigo-100 rounded-xl shadow-lg card-hover" aria-label="View Big Data Analytics project on GitHub">
           <div class="flex items-center gap-3 mb-4">
@@ -683,9 +712,11 @@
           <p class="text-gray-700">2022 - Comprehensive examples and practice problems in algorithms for continuous learning.</p>
         </a>
         <div class="p-6 bg-gradient-to-br from-purple-50 to-violet-100 rounded-xl shadow-lg card-hover">
-          <h3 class="text-xl font-bold mb-4 text-violet-600">Oracle Cloud Certification</h3>
-          <img src="images/oci-certificate.png" class="w-20 mb-4 rounded" alt="Oracle Cloud Infrastructure 2021 Certified Architect Associate certificate - OCI certification demonstrating cloud architecture expertise">
-          <p class="text-gray-700">Oracle Cloud Infrastructure Foundations (2021) and Architect Associate (2022) - Demonstrating expertise in cloud architecture.</p>
+          <div class="flex items-center gap-3 mb-4">
+            <i data-lucide="bot" class="w-8 h-8 text-violet-600" aria-hidden="true"></i>
+            <h3 class="text-xl font-bold text-violet-600">Agentic AI Capstones</h3>
+          </div>
+          <p class="text-gray-700">2026 - Multi-agent decision support built with Google ADK, and an MLOps pipeline for predictive maintenance, as part of the IIIT Bangalore Executive PG programme.</p>
         </div>
         <div class="p-6 bg-gradient-to-br from-orange-50 to-red-100 rounded-xl shadow-lg card-hover">
           <h3 class="text-xl font-bold mb-4 text-red-600">TechGig Competition</h3>
