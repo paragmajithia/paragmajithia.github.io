@@ -511,17 +511,18 @@
   <section id="experience" class="py-20" style="background-color: var(--bg-secondary);">
     <div class="max-w-7xl mx-auto px-6">
       <h2 class="text-4xl font-bold text-center mb-4 section-title">Professional Experience</h2>
-      <p class="text-center mb-12 muted">Recent roles in detail; earlier roles expand on click</p>
+      <p class="text-center mb-12 muted">Click any role to expand or collapse</p>
       <div class="timeline">
         <div class="timeline-item">
-          <div class="enhanced-card">
-            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3 gap-2">
+          <details class="enhanced-card older-role" open>
+            <summary class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 cursor-pointer">
               <div>
                 <h3 class="text-xl font-semibold" style="color: var(--text-accent);">Executive Director · Software Lead</h3>
                 <p class="font-medium muted">MSCI Inc. · Mumbai</p>
               </div>
-              <span class="text-sm font-medium px-3 py-1 rounded-full self-start" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Mar 2025 – Present</span>
-            </div>
+              <span class="text-sm font-medium px-3 py-1 rounded-full self-start whitespace-nowrap" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Mar 2025 – Present</span>
+            </summary>
+            <div class="mt-3">
             <p class="body-text">Multi-tenant SaaS platform for institutional portfolio management, accounting and reporting. Leading a team of 9 and coordinating with QA and SRE while staying hands-on.</p>
             <ul class="list-disc pl-5 mt-3 space-y-1 body-text">
               <li>Architected and delivered a conversational AI capability using Google ADK, Vertex AI Agent Engine and MCP, including authentication and access control for agentic clients.</li>
@@ -534,17 +535,19 @@
               <li>Driving AI-assisted engineering adoption through shared agent skills, design standards and workflow automation.</li>
             </ul>
             <p class="text-sm mt-3 muted"><span class="font-semibold">Stack:</span> C#/.NET, T-SQL, Python, Angular, GCP (GKE, Cloud Run), Kubernetes, Helm, KEDA, Pub/Sub, Redis, Auth0, Dremio</p>
-          </div>
+            </div>
+          </details>
         </div>
         <div class="timeline-item">
-          <div class="enhanced-card">
-            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3 gap-2">
+          <details class="enhanced-card older-role">
+            <summary class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 cursor-pointer">
               <div>
                 <h3 class="text-xl font-semibold" style="color: var(--text-accent);">Senior Director, Solutions Architect</h3>
                 <p class="font-medium muted">Viacom18 Media (JioCinema) · Mumbai</p>
               </div>
-              <span class="text-sm font-medium px-3 py-1 rounded-full self-start" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Sep 2022 – Feb 2025</span>
-            </div>
+              <span class="text-sm font-medium px-3 py-1 rounded-full self-start whitespace-nowrap" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Sep 2022 – Feb 2025</span>
+            </summary>
+            <div class="mt-3">
             <ul class="list-disc pl-5 mt-3 space-y-1 body-text">
               <li>Led the complete migration of the media catalog from the Voot OTT backend to the JioCinema OTT backend.</li>
               <li>Led the OTT content management platform, designing deliveries built by 6 developers and 3 QA.</li>
@@ -553,23 +556,26 @@
               <li>Moved CI/CD from Azure DevOps to GitHub Actions and secrets to GCP Secret Manager.</li>
             </ul>
             <p class="text-sm mt-3 muted"><span class="font-semibold">Stack:</span> Node.js, Express, Go, Elasticsearch, Redis, RabbitMQ, GCP, AWS, Kubernetes, Akamai</p>
-          </div>
+            </div>
+          </details>
         </div>
         <div class="timeline-item">
-          <div class="enhanced-card">
-            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-3 gap-2">
+          <details class="enhanced-card older-role">
+            <summary class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 cursor-pointer">
               <div>
                 <h3 class="text-xl font-semibold" style="color: var(--text-accent);">Technical Lead</h3>
                 <p class="font-medium muted">Trafigura Global Services · Mumbai</p>
               </div>
-              <span class="text-sm font-medium px-3 py-1 rounded-full self-start" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Aug 2019 – Sep 2022</span>
-            </div>
+              <span class="text-sm font-medium px-3 py-1 rounded-full self-start whitespace-nowrap" style="background-color: var(--bg-tertiary); color: var(--text-accent);">Aug 2019 – Sep 2022</span>
+            </summary>
+            <div class="mt-3">
             <ul class="list-disc pl-5 mt-3 space-y-1 body-text">
               <li>Led, developed and launched a new claims module for the physical commodity trading platform.</li>
               <li>Led enhancements to the centralised data platform serving logistics, trade management, claims, orders and pricing.</li>
             </ul>
             <p class="text-sm mt-3 muted"><span class="font-semibold">Stack:</span> Java, Spring, Hibernate, Oracle, Python</p>
-          </div>
+            </div>
+          </details>
         </div>
         <div class="timeline-item">
           <details class="enhanced-card older-role">
